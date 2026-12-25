@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+logs/
+data/raw/*
+data/processed/*
+data/curated/*
+
+!.gitkeep
+
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
